@@ -30,7 +30,7 @@ document.addEventListener("DOMContentLoaded", function () {
             "Destination: " + destination + "\n" +
             "Passengers: " + passengers;
 
-        const whatsappNumber = "91998592589";
+        const whatsappNumber = "919985925839";
 
         const url = "https://wa.me/" +
             whatsappNumber +
